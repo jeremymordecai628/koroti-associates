@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KOROTI ASSOCIATES </title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #1d2939;
+            background: #ffffff;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* =========================
+           NAVIGATION
+        ========================= */
+
+        .navbar {
+            width: 100%;
+            padding: 20px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #ffffff;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+	    display: flex;
+	    align-items: center;
+	    gap: 10px;
+            color: #123c35;
+        }
+
+        .logo span {
+            color: #c49a4a;
+        }
+	.logo img {
+		width: 55px;
+		height: 55px;
+		object-fit: contain;
+		display: block;
+	}
+
+        .nav-links {
+            display: flex;
+            gap: 35px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 15px;
+            font-weight: 500;
+            color: #344054;
+        }
+
+        .nav-links a:hover {
+            color: #c49a4a;
+        }
+
+        .nav-button {
+            padding: 12px 22px;
+            background: #123c35;
+            color: white;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 650px;
+            padding: 80px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #f5f7f5;
+            gap: 50px;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-label {
+            color: #c49a4a;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            line-height: 1.1;
+            color: #123c35;
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #667085;
+            margin-bottom: 35px;
+            max-width: 520px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-primary {
+            background: #123c35;
+            color: white;
+            padding: 15px 28px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .btn-secondary {
+            border: 1px solid #123c35;
+            color: #123c35;
+            padding: 14px 28px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .hero-image {
+            width: 45%;
+            height: 420px;
+            background: #123c35;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .hero-image-content {
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 50px;
+            width: 80%;
+        }
+
+        .hero-image h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        /* =========================
+           ABOUT
+        ========================= */
+
+        .about {
+            padding: 100px 7%;
+            display: flex;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-image {
+            width: 45%;
+            min-height: 400px;
+            background: #e9eee9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-image-box {
+            width: 70%;
+            height: 70%;
+            background: #123c35;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .about-content {
+            flex: 1;
+        }
+
+        .section-label {
+            color: #c49a4a;
+            text-transform: uppercase;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 40px;
+            line-height: 1.2;
+            color: #123c35;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            color: #667085;
+            margin-bottom: 20px;
+        }
+
+        .about-list {
+            list-style: none;
+            margin-top: 25px;
+        }
+
+        .about-list li {
+            margin-bottom: 12px;
+            color: #344054;
+        }
+
+        .about-list li::before {
+            content: "✓";
+            color: #c49a4a;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* =========================
+           SERVICES
+        ========================= */
+
+        .services {
+            padding: 100px 7%;
+            background: #f5f7f5;
+            text-align: center;
+        }
+
+        .services-header {
+            max-width: 650px;
+            margin: auto;
+            margin-bottom: 55px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            text-align: left;
+        }
+
+        .service-card {
+            background: white;
+            padding: 35px;
+            border: 1px solid #e5e7eb;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .service-number {
+            font-size: 14px;
+            color: #c49a4a;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            color: #123c35;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: #667085;
+            font-size: 15px;
+        }
+
+        /* =========================
+           STATS
+        ========================= */
+
+        .stats {
+            padding: 70px 7%;
+            background: #123c35;
+            color: white;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            text-align: center;
+        }
+
+        .stat h2 {
+            font-size: 40px;
+            color: #c49a4a;
+        }
+
+        .stat p {
+            color: #d0d5d9;
+        }
+
+        /* =========================
+           WHY US
+        ========================= */
+
+        .why-us {
+            padding: 100px 7%;
+        }
+
+        .why-header {
+            max-width: 650px;
+            margin-bottom: 50px;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .why-card {
+            padding: 30px 0;
+        }
+
+        .why-icon {
+            width: 55px;
+            height: 55px;
+            background: #f5f0e5;
+            color: #123c35;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .why-card h3 {
+            color: #123c35;
+            margin-bottom: 10px;
+        }
+
+        .why-card p {
+            color: #667085;
+        }
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .cta {
+            margin: 0 7% 100px;
+            padding: 70px;
+            background: #f5f0e5;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .cta h2 {
+            color: #123c35;
+            font-size: 38px;
+            line-height: 1.2;
+            max-width: 600px;
+        }
+
+        .cta p {
+            color: #667085;
+            margin-top: 10px;
+        }
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact {
+            padding: 90px 7%;
+            background: #f5f7f5;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+        }
+
+        .contact-info h2 {
+            font-size: 38px;
+            color: #123c35;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            color: #667085;
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            margin-bottom: 20px;
+        }
+
+        .contact-item strong {
+            display: block;
+            color: #123c35;
+        }
+
+        .contact-item span {
+            color: #667085;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 35px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 7px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #344054;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #d0d5dd;
+            outline: none;
+            font-family: inherit;
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            background: #123c35;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #0c2924;
+            color: white;
+            padding: 60px 7% 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-brand h2 {
+            margin-bottom: 15px;
+        }
+
+        .footer-brand span {
+            color: #c49a4a;
+        }
+
+        .footer-brand p {
+            color: #b5c0bd;
+            max-width: 350px;
+        }
+
+        .footer-column h4 {
+            margin-bottom: 18px;
+        }
+
+        .footer-column a {
+            display: block;
+            color: #b5c0bd;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 20px;
+            color: #98a6a2;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content {
+                max-width: 100%;
+            }
+
+            .hero p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                width: 100%;
+            }
+
+            .about {
+                flex-direction: column;
+            }
+
+            .about-image {
+                width: 100%;
+            }
+
+            .services-grid,
+            .why-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr 1fr;
+                gap: 30px;
+            }
+
+            .contact {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .cta {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .hero {
+                padding: 60px 5%;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .services-grid,
+            .why-grid,
+            .stats,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about,
+            .services,
+            .why-us,
+            .contact {
+                padding: 70px 5%;
+            }
+
+            .cta {
+                margin: 0 5% 70px;
+                padding: 40px 30px;
+            }
+
+            .cta h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+		 <img src="{{ url_for('static', filename='images/logo.jpeg') }}">
+            KOROTI  ASSOCIATES
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-button">
+            Get In Touch
+        </a>
+
+    </nav>
+
+     {% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    {% for category, message in messages %}
+      <div class="flash {{ category }}">
+        {{ message }}
+      </div>
+    {% endfor %}
+        {% endif %}
+    {% endwith %}
+    <!-- =========================
+         HERO
+    ========================== -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                Accounting & Advisory
+            </div>
+
+            <h1>
+                Your Numbers.<br>
+                Our Expertise.
+            </h1>
+
+            <p>
+	    Koroti Associates is an Accounting and Consulting advisory services firm registered
+in Kenya and Tanzania. The promoters of the firm have over 40 years combined
+experience in reporting and financial systems implementation across various
+business verticals and sectors, within the manufacturing, public and private entities. </p>
+
+            <div class="hero-buttons">
+
+		    <a href="{{url_for('leadership')}}" class="btn-primary">
+                    Our Leaders
+                </a>
+
+                <a href="#contact" class="btn-secondary">
+                    Schedule  a  Consultation
+		</a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="hero-image-content">
+
+                <h2>
+                    Financial Clarity
+                </h2>
+
+                <p>
+                    Helping businesses understand their numbers
+                    and build a stronger financial future.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT
+    ========================== -->
+
+    <section class="about" id="about">
+
+        <div class="about-image">
+
+            <div class="about-image-box">
+
+                <h2>
+                    Trusted Financial
+                    Partners
+                </h2>
+
+            </div>
+
+        </div>
+
+        <div class="about-content">
+
+            <div class="section-label">
+                About Our Firm
+            </div>
+
+            <h2 class="section-title">
+                More Than Numbers,
+                We Build Confidence.
+            </h2>
+
+            <p>
+                At Korot & Associates, we believe accounting is
+                more than recording transactions. It is about
+                giving business owners the information they need
+                to make confident decisions.
+            </p>
+
+            <p>
+                Our team works closely with individuals,
+                entrepreneurs and organizations to provide
+                practical financial solutions tailored to their
+                unique needs.
+            </p>
+
+            <ul class="about-list">
+                <li>Professional and reliable service</li>
+                <li>Experienced financial professionals</li>
+                <li>Client-focused approach</li>
+                <li>Practical business advice</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SERVICES
+    ========================== -->
+
+    <section class="services" id="services">
+
+        <div class="services-header">
+
+            <div class="section-label">
+                What We Do
+            </div>
+
+            <h2 class="section-title">
+                Our Professional Services
+            </h2>
+
+            <p>
+                Comprehensive financial services designed to
+                support your business at every stage.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    01
+                </div>
+
+                <h3>
+                    Business Systems analysis and implementation
+                </h3>
+
+                <p>
+                    Accurate financial records and bookkeeping
+                    services that give you a clear picture of
+                    your business performance.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    02
+                </div>
+
+                <h3>
+                    Taxation consultancy service
+                </h3>
+
+                <p>
+                    Professional tax preparation, compliance
+                    and planning services to help you meet your
+                    obligations efficiently.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    03
+                </div>
+
+                <h3>
+                    Audit & Assurance
+                </h3>
+
+                <p>
+                    Independent assurance services designed to
+                    strengthen financial reporting and
+                    stakeholder confidence.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    04
+                </div>
+
+                <h3>
+                    Contract Accounting services
+                </h3>
+
+                <p>
+                    Strategic financial advice to help businesses
+                    improve performance, manage risks and grow.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    05
+                </div>
+
+                <h3>
+                    Sustainability performance measurement and reporting
+                </h3>
+
+                <p>
+                    Reliable payroll processing and reporting
+                    designed to simplify your business operations.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">
+                    06
+                </div>
+
+                <h3>
+                    Training and capacity building of Accounting and Finance Professionals
+                </h3>
+
+                <p>
+                    Financial planning and analysis that helps
+                    you plan for sustainable long-term growth.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         STATISTICS
+    ========================== -->
+
+    <section class="stats">
+
+        <div class="stat">
+
+            <h2>Integrity</h2>
+
+            <p>
+                We operate with honesty, transparency and
+                professional ethics in everything we do.
+            </p>
+
+        </div>
+
+        <div class="stat">
+
+            <h2>Accuracy</h2>
+
+            <p>
+                We pay close attention to detail to ensure
+                reliable financial information and reporting.
+            </p>
+
+        </div>
+
+        <div class="stat">
+
+            <h2> Confidentiality</h2>
+
+            <p>
+                Your financial information is handled with
+                discretion, security and the highest level
+                of confidentiality.
+            </p>
+
+        </div>
+
+        <div class="stat">
+
+            <h2> Excellence</h2>
+
+            <p>
+                We continuously strive to deliver high-quality
+                services and practical financial solutions.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         WHY US
+    ========================== -->
+
+    <section class="why-us" id="why-us">
+
+        <div class="why-header">
+
+            <div class="section-label">
+                Why Choose Us
+            </div>
+
+            <h2 class="section-title">
+                Financial Expertise You Can Trust
+            </h2>
+
+            <p>
+                We combine technical expertise with a practical
+                understanding of business to deliver meaningful
+                financial solutions.
+            </p>
+
+        </div>
+
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    ✓
+                </div>
+
+                <h3>
+                    Professional
+                </h3>
+
+                <p>
+                    We maintain the highest standards of
+                    professionalism and financial integrity.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    $
+                </div>
+
+                <h3>
+                    Value Driven
+                </h3>
+
+                <p>
+                    Our services are designed to create measurable
+                    value for your business.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    ★
+                </div>
+
+                <h3>
+                    Experienced
+                </h3>
+
+                <p>
+                    Our team brings experience across accounting,
+                    taxation and business advisory.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CTA
+    ========================== -->
+
+    <section class="cta">
+
+        <div>
+
+            <h2>
+                Let's Build a Stronger
+                Financial Future Together.
+            </h2>
+
+            <p>
+                Speak with our team about your accounting,
+                tax or business advisory needs.
+            </p>
+
+        </div>
+
+        <a href="#contact" class="btn-primary">
+            Talk to an Expert
+        </a>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================== -->
+
+    <section class="contact" id="contact">
+
+        <div class="contact-info">
+
+            <div class="section-label">
+                Contact Us
+            </div>
+
+            <h2>
+                Let's Talk About
+                Your Business.
+            </h2>
+
+            <p>
+                Have a question about our services? Get in touch
+                with our team and schedule a consultation.
+            </p>
+
+
+            <div class="contact-item">
+
+                <strong>
+                    Address
+                </strong>
+
+                <span>
+                    Block 2/8307, Eastern Bypass, Ruiru
+                </span>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <strong>
+                    Phone
+                </strong>
+
+                <span>
+                    +254 713 603 129  
+                </span>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <strong>
+                    Email
+                </strong>
+
+                <span>
+                    info@koritiassociates.com  
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <form class="contact-form"method="POST"action="{{ url_for('contact') }}">
+            <div class="form-group">
+
+                <label>Full Name</label>
+                <input  type="text" name="full_name" placeholder="Your name" required > 
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="you@example.com" required >
+            </div>
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" name="phone"  placeholder="+254..." required  >
+            </div>
+            <div class="form-group">
+                <label>Message</label>
+		<textarea name="message"placeholder="How can we help you?" required ></textarea>
+            </div>
+            <button type="submit" class="submit-button" >Send Message</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <h2>
+                    KOROTI ASSOCIATES
+                </h2>
+
+                <p>
+                    The firm’s clients include manufacturing corporates and privately owned
+businesses as well as other social enterprises. The firm is committed to being
+responsive, connected and gaining insightful understanding of the business cycle of
+each of our clients. We are dedicated to providing clients with exceptional value-
+added and timely services.
+
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Company
+                </h4>
+
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#why-us">Why Choose Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Services
+                </h4>
+
+                <a href="#services">Accounting</a>
+                <a href="#services">Tax Services</a>
+                <a href="#services">Audit</a>
+                <a href="#services">Advisory</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Contact
+                </h4>
+
+                <a href="#contact">Contact Us</a>
+                <a href="#contact">Book Consultation</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            © 2026 Korot & Associates. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+```
+

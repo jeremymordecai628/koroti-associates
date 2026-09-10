@@ -1,0 +1,190 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #f0f4f8, #d9e4f5);
+    color: #333;
+}
+
+h1, h2 {
+    color: #0d3b66;
+    margin: 0.5em 0;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: linear-gradient(to right, #0d3b66, #144f8c);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    margin-right: 15px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffd166;
+    text-shadow: 1px 1px 2px #333;
+}
+
+/* Section Styles */
+section {
+    padding: 60px 20px;
+    min-height: 100vh;
+    transition: all 0.5s ease;
+}
+
+.fade-section {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.fade-section.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Flip Card */
+.flip-container {
+    perspective: 1000px;
+    margin-bottom: 40px;
+}
+
+.flipper {
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+    transform-style: preserve-3d;
+    transition: transform 0.8s;
+}
+
+.flip-container:hover .flipper {
+    transform: rotateY(180deg);
+}
+
+.front, .back {
+    backface-visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.front {
+    background: #ffd166;
+    color: #333;
+}
+
+.back {
+    background: #06d6a0;
+    color: white;
+    transform: rotateY(180deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.back img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Lists */
+.ppt-list {
+    list-style: none;
+    padding: 0;
+}
+
+.ppt-list li {
+    background: linear-gradient(to right, #06d6a0, #1b9aaa);
+    color: white;
+    margin: 10px 0;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ppt-list li:hover {
+    transform: translateX(10px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Leader Section */
+.content-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+}
+
+.leader-img {
+    max-width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Profile Card */
+.profile-card {
+    max-width: 500px;
+    margin: 20px auto;
+    background: linear-gradient(to right, #ef476f, #ffd166);
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #144f8c;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .content-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+}
+

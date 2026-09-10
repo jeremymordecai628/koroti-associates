@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Koroti Associates</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="logo">
+    <img src="{{ url_for('static', filename='images/log.jpeg') }}" alt="Logo" style="max-height:60px;">
+  </div>
+
+  <nav>
+    <a href="#" data-target="home" class="active">Home</a>
+    <a href="#" data-target="cv">Leaders</a>
+    <a href="#" data-target="prwofile">Profile</a>
+  </nav>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="active">
+      <h1>Home</h1>
+
+      <!-- FLIP CONTAINER: front = paragraph, back = image -->
+      <div class="flip-container" id="home-flip">
+        <div class="flipper">
+          <div class="front">
+            <p>
+              Koroti Associates is an Accounting and Consulting firm registered in Kenya that offers
+              professional accounting and business advisory services. The promoters have over 35 years
+              combined experience in manufacturing, finance, and consulting across public and private sectors.
+            </p>
+          </div>
+          <div class="back">
+            <img src="{{ url_for('static', filename='images/image2.jpeg') }}" alt="Office image">
+          </div>
+        </div>
+      </div>
+
+      <h2>Our Areas of Expertise</h2>
+      <ul class="ppt-list">
+        <li>Audit and Assurance services</li>
+        <li>Taxation consultancy services</li>
+        <li>Business Systems analysis and implementation</li>
+        <li>Business Intelligence and Reporting</li>
+        <li>Sustainability performance measurement and reporting</li>
+        <li>Training and capacity building of Accounting and Finance Professionals</li>
+      </ul>
+
+      <footer>
+        CPA Mumia Koroti — MANAGING PARTNER <br>
+        ICPAK member no.8219 ▪ MBA (Finance)-UON ▪ BA (Economics)-MU ▪ IOD (K) member no.1486 <br>
+        <a href="https://www.linkedin.com/in/cpa-mumia-koroti-b0251b56/" target="_blank" class="lnk">LinkedIn</a>
+      </footer>
+    </section>
+
+    <!-- CV -->
+    <section id="cv">
+      <h2>Our Leader</h2>
+      <div class="content-container">
+	      <img src="{{ url_for('static', filename='images/lab.jpg') }}" alt="Laboratory Image">
+    <p>
+    CPA Mumia Koroti has over 30 years’ experience in increasingly responsible roles within Accounting and
+Finance functions in both private and public enterprise environments. With wider exposure in project
+financing, financial model processes, syndicated financing arrangements and stakeholder relations
+management. Well versed in management of board matters and corporate governance practices, risk
+management and ESG measurement and disclosures.
+    </p>
+</div>
+    </section>
+
+    <!-- Profile -->
+    <section id="profile">
+      <h2>Profile</h2>
+      <p><strong>Name:</strong> Jeremy Mordecai</p>
+      <p><strong>Email:</strong> you@example.com</p>
+      <p><strong>Location:</strong> Kenya</p>
+      <p>Short bio about yourself goes here.</p>
+      <footer>
+        CPA Mumia Koroti — MANAGING PARTNER <br>
+        ICPAK member no.8219 ▪ MBA (Finance)-UON ▪ BA (Economics)-MU ▪ IOD (K) member no.1486 <br>
+        <a href="https://www.linkedin.com/in/cpa-mumia-koroti-b0251b56/" target="_blank" class="lnk">LinkedIn</a>
+      </footer>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
