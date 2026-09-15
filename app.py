@@ -7,12 +7,13 @@ Python modules used:
 from flask import Flask, render_template, redirect, request, jsonify,flash,url_for
 import traceback  
 import requests
+from datetime import datetime
 from flask_sqlalchemy import SQLAlchemy
 
 
 app = Flask(__name__)
-app.config["SECRET_KEY"] = "your-secret-key"
-app.config["SQLALCHEMY_DATABASE_URI"] = ("mysql+pymysql://root:1412@localhost/korotiassociates")
+app.config["SECRET_KEY"] = "e3354dd8cde6da36ed49d7934598a50f4b94a9a34b688c405522fbdb2da70eba"
+app.config["SQLALCHEMY_DATABASE_URI"] = ("mysql+pymysql://ywouudgj_korotiuser:H}[cCnG#rFcAixG}@localhost/ywouudgj_korotiassociates")
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 db = SQLAlchemy(app)
 class ContactMessage(db.Model):
@@ -24,6 +25,8 @@ class ContactMessage(db.Model):
     email = db.Column(db.String(150),unique=True,nullable=False)
     phone = db.Column(db.String(30),nullable=False)
     message = db.Column(db.Text,nullable=False)
+    time = db.Column(db.DateTime, nullable=False, default=datetime.utcnow)
+    
 @app.route("/")
 def index():
     return render_template("index.html")
@@ -58,11 +61,10 @@ def contact():
         return redirect(url_for("index"))
     except Exception as e:
         traceback.print_exc()
-        flash("Their is an error conduct IT")
+        flash("An error comeback soon sorry for the incovince")
         return redirect(url_for("index"))
 
 
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)
-

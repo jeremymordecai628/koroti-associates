@@ -1,0 +1,796 @@
+Traceback (most recent call last):
+  File "/home/ywouudgj/koroti-associates/passenger_wsgi.py", line 8, in <module>
+    wsgi = imp.load_source('wsgi', 'app.py')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/alt/python311/lib64/python3.11/imp.py", line 172, in load_source
+    module = _load(spec)
+             ^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 721, in _load
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "app.py", line 17, in <module>
+    db = SQLAlchemy(app)
+         ^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/flask_sqlalchemy/extension.py", line 278, in __init__
+    self.init_app(app)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/flask_sqlalchemy/extension.py", line 374, in init_app
+    engines[key] = self._make_engine(key, options, app)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/flask_sqlalchemy/extension.py", line 665, in _make_engine
+    return sa.engine_from_config(options, prefix="")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 844, in engine_from_config
+    return create_engine(url, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in create_engine
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 617, in create_engine
+    dbapi = dbapi_meth(**dbapi_args)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/dialects/mysql/pymysql.py", line 116, in import_dbapi
+    return __import__("pymysql")
+           ^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'pymysql'
+Traceback (most recent call last):
+  File "/home/ywouudgj/koroti-associates/passenger_wsgi.py", line 8, in <module>
+    wsgi = imp.load_source('wsgi', 'app.py')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/alt/python311/lib64/python3.11/imp.py", line 172, in load_source
+    module = _load(spec)
+             ^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 721, in _load
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "app.py", line 17, in <module>
+    db = SQLAlchemy(app)
+         ^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/flask_sqlalchemy/extension.py", line 278, in __init__
+    self.init_app(app)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/flask_sqlalchemy/extension.py", line 374, in init_app
+    engines[key] = self._make_engine(key, options, app)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/flask_sqlalchemy/extension.py", line 665, in _make_engine
+    return sa.engine_from_config(options, prefix="")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 844, in engine_from_config
+    return create_engine(url, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in create_engine
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 617, in create_engine
+    dbapi = dbapi_meth(**dbapi_args)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/dialects/mysql/pymysql.py", line 116, in import_dbapi
+    return __import__("pymysql")
+           ^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'pymysql'
+[UID:1502][3546492] Child process with pid: 3546532 was killed by signal: 15, core dumped: no
+[UID:1502][1365621] packetLen < 0
+[UID:1502][1365621] packetLen < 0
+[UID:1502][1365621] packetLen < 0
+Traceback (most recent call last):
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 144, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3319, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 448, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1272, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 178, in _do_get
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 176, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 389, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+    self.__connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 667, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 372, in __init__
+    self.connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 702, in connect
+    self._request_authentication()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 1000, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.OperationalError: (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 56, in contact
+    db.session.commit()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 596, in commit
+    return self._proxied.commit()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 2035, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1316, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1290, in _prepare_impl
+    self.session.flush()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 465, in execute
+    rec.execute(self)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 641, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 61, in save_obj
+    for (
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 224, in _organize_states_for_save
+    for state, dict_, mapper, connection in _connections_for_states(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 1760, in _connections_for_states
+    connection = uowtransaction.transaction.connection(base_mapper)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in connection
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1041, in connection
+    return self._connection_for_bind(bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1177, in _connection_for_bind
+    conn = self._parent._connection_for_bind(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1191, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3295, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 146, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 2450, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 144, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3319, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 448, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1272, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 178, in _do_get
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 176, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 389, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+    self.__connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 667, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 372, in __init__
+    self.connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 702, in connect
+    self._request_authentication()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 1000, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback (most recent call last):
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 144, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3319, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 448, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1272, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 178, in _do_get
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 176, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 389, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+    self.__connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 667, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 372, in __init__
+    self.connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 702, in connect
+    self._request_authentication()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 1000, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.OperationalError: (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 56, in contact
+    db.session.commit()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 596, in commit
+    return self._proxied.commit()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 2035, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1316, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1290, in _prepare_impl
+    self.session.flush()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 465, in execute
+    rec.execute(self)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 641, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 61, in save_obj
+    for (
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 224, in _organize_states_for_save
+    for state, dict_, mapper, connection in _connections_for_states(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 1760, in _connections_for_states
+    connection = uowtransaction.transaction.connection(base_mapper)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in connection
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1041, in connection
+    return self._connection_for_bind(bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1177, in _connection_for_bind
+    conn = self._parent._connection_for_bind(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1191, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3295, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 146, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 2450, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 144, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3319, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 448, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1272, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 178, in _do_get
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 176, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 389, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+    self.__connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 667, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 372, in __init__
+    self.connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 702, in connect
+    self._request_authentication()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 1000, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback (most recent call last):
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 144, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3319, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 448, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1272, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 178, in _do_get
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 176, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 389, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+    self.__connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 667, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 372, in __init__
+    self.connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 702, in connect
+    self._request_authentication()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 1000, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.OperationalError: (1044, "Access denied for user 'ywouudgj_ywouudgj'@'localhost' to database 'ywouudgj_korotiassociates'")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 59, in contact
+    db.session.commit()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 596, in commit
+    return self._proxied.commit()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 2035, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1316, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1290, in _prepare_impl
+    self.session.flush()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 465, in execute
+    rec.execute(self)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 641, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 61, in save_obj
+    for (
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 224, in _organize_states_for_save
+    for state, dict_, mapper, connection in _connections_for_states(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 1760, in _connections_for_states
+    connection = uowtransaction.transaction.connection(base_mapper)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in connection
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1041, in connection
+    return self._connection_for_bind(bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1177, in _connection_for_bind
+    conn = self._parent._connection_for_bind(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1191, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3295, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 146, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 2450, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 144, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3319, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 448, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1272, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 178, in _do_get
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 176, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 389, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+    self.__connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 667, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 372, in __init__
+    self.connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 702, in connect
+    self._request_authentication()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 1000, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1044, "Access denied for user 'ywouudgj_ywouudgj'@'localhost' to database 'ywouudgj_korotiassociates'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback (most recent call last):
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 144, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3319, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 448, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1272, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 178, in _do_get
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 176, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 389, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+    self.__connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 667, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 372, in __init__
+    self.connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 702, in connect
+    self._request_authentication()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 1000, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.OperationalError: (1044, "Access denied for user 'ywouudgj_korotiuser'@'localhost' to database 'ywouudgj_korotiassociates'")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 59, in contact
+    db.session.commit()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 596, in commit
+    return self._proxied.commit()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 2035, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1316, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1290, in _prepare_impl
+    self.session.flush()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 465, in execute
+    rec.execute(self)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 641, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 61, in save_obj
+    for (
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 224, in _organize_states_for_save
+    for state, dict_, mapper, connection in _connections_for_states(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 1760, in _connections_for_states
+    connection = uowtransaction.transaction.connection(base_mapper)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in connection
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1041, in connection
+    return self._connection_for_bind(bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1177, in _connection_for_bind
+    conn = self._parent._connection_for_bind(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1191, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3295, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 146, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 2450, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 144, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3319, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 448, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1272, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 178, in _do_get
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 176, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 389, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+    self.__connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 667, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 372, in __init__
+    self.connect()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 702, in connect
+    self._request_authentication()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 1000, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/ywouudgj/virtualenv/koroti-associates/3.11/lib/python3.11/site-packages/pymysql/err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1044, "Access denied for user 'ywouudgj_korotiuser'@'localhost' to database 'ywouudgj_korotiassociates'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
